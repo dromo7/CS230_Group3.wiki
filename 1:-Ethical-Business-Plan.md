@@ -24,5 +24,60 @@ Any online service that involves payment processing runs the risk of being breac
 We will hire experts in the field of cyber security along with researchers involved in the science of addiction to ensure our games are designed ethically. The researcher B.F. Skinner was a psychologist who believed that controlling an organism’s surrounding stimuli was the key to controlling its behavior [2]. He used experiments with mice in which they were split into 2 groups, one of whom received a consistent reward when pressing a button, the other which received a reward at random when pressing a button. The second group became obsessed with the button, and this forms the basis of many unethical game’s design. We hope to avoid this scenario by employing experts in the field of psychology.
 ## OKR 2
 ### Objective and Key Result
+An objective that my team’s company is trying to achieve is to develop strong data-privacy practices that minimize data collection and keep players informed about how their information is used.
+
+A key result that supports this objective is achieving 90% player comprehension on the data-transparency pop up during usability testing.  This key result focuses on making sure players clearly understand what information the game collects and why.  According to the research done by the Pew Research Center, “Many Americans have little to no understanding of what companies are doing with the data that is collected about them” and their survey found that “just 9% of adults say they always read a company’s privacy policy before agreeing to the terms and conditions…More than a third of adults (36%) say they never read a privacy policy before agreeing to it” [1], which reinforces why our transparency pop-up must be simple and easy for players to understand.
+
+The primary stakeholders are the players themselves, who interact with the transparency pop-up during account creation or when new features require additional data.  Their ability to make informed decisions depends on how clearly information is presented.  Parents and guardians are also important stakeholders, especially for younger players who may not fully understand privacy concepts.  They rely on clear explanations to determine whether our game is safe for their children.
+
+Our customer base is diverse, including teenagers, college students, and adults who enjoy competitive strategy games.  Players come from a wide range of racial and gender backgrounds, and income levels vary from lower-income students to working adults.  Many players are interested in competitive gaming, skill-based progression systems, and being a part of Esports/competitive teams.  And because our game avoids pay-to-win mechanics, it attracts players who value fairness and transparency, making clear communication especially important for maintaining trust.
+
+Additional stakeholders include the company itself, which must design and test the transparency interface; cloud service providers that store user data; and platform companies such as the Apple App Store and Google Play, which enforce their own privacy and data-handling requirements.  Government and regulatory bodies like COPPA, GDPR, and CCPA also shape what information can be collected and how it must be disclosed.  These groups are connected through shared responsibilities: players depend on Game Sector to protect their information, parents depend on both the company and regulators to ensure safe use for minors, and the company depends on cloud providers and platform policies to remain compliant.  Achieving this key result strengthens trust across all stakeholders by demonstrating that players genuinely understand how their data is handled.
+
+### Metric(s) with Experiment(s)
+Success for this OKR will be measured by how well players understand the data-transparency pop-up after seeing it.  The main metric we will use is the player comprehension rate, which tells us the percentage of users who correctly understand what data the game collects and why.  To measure this, we will run a usability study where players go through a short account-creation flow and then answer a simple five question quiz about the pop-up.  For example, we will recruit around 150 players from our target audience and ask questions about what data is collected, how it is stored, and whether players can opt out of certain types of data.  If at least 90% of participants answer four out of the five questions correctly (80%), then we will consider the Key Result achieved.  If the score is lower, we will revise the pop-up to make it clearer and run the test again.
+
+Here is the actual quiz we will use:
+
+Q1.  What types of data does Game Sector collect?
+     A. Email and gameplay statistics
+     B. Your phone contacts
+     C. Your photos
+     D. Your text messages
+        Correct Answer: A
+Q2.  Why does the game collect gameplay statistics?
+     A. To sell data to advertisers
+     B. To improve fairness and match players by skill
+     C. To track your location
+     D. For unrelated marketing purposes
+        Correct Answer: B
+Q3.  Where is your data stored?
+     A. On unsecured public servers
+     B. On Game Sector’s secure cloud servers
+     C. On every player’s device
+     D. On social media platforms
+        Correct Answer: B
+Q4.  Can players opt out of certain data collection?
+     A. Yes, for non essential data
+     B. No, players have no control
+     C. Only if they pay for premium
+     D. Only if they delete their account
+        Correct Answer: A
+Q5. When does Game Sector notify players about data changes?
+     A. Never
+     B. Only after complaints
+     C. Whenever new features require additional data
+     D. Only once per year
+        Correct Answer: C
+
+	A second metric we will use is the task success rate, which focuses on whether players can simply explain the data-collection practices in their own words.  This helps us see if players truly understand the information rather than just selecting the right quiz answers.  To measure this, we will run a smaller think-aloud study with about 50 participants.  After viewing the pop-up, each person will be asked to describe what data the game collects and why it is needed.  Their responses will be reviewed and scored as either fully correct, partially correct, or incorrect.  Our goal is for at least 85% of the participants to give a fully correct explanation.  A fully correct response must simply explain both what data is collected and why.  If many players struggle, that will show us that the pop-up still needs improvement.
+
+	Together, these two experiments help us measure both accuracy and real understanding.  The quiz gives us a clear percentage score and the think-aloud interviews show whether players can actually explain the information.  Using both methods helps us make sure our data-privacy practices are clear, transparent, and easy for players to understand.
+### Ethical Impact(s)/Issue(s)
+Pursuing this OKR brings several ethical implications and potential issues.  Since our goal is to minimize data collection and keep players informed about how their information is used, we have to consider what could happen if players misunderstand the transparency pop-up or if the information is not communicated clearly enough.  Even with good intentions, unclear data practices can lead to players unknowingly agreeing to something they did not fully understand, which raises serious ethical concerns around informed consent and privacy.
+
+One of the main concerns is privacy.  If the transparency pop-up is confusing or too long, players might skip through it without realizing what data the game collects.  This could lead to situations where players believe the game only collects basic account information, when in reality it also collects gameplay statistics or device information.  A real-world case that highlights this risk is the EPIC v. Presidential Advisory Commission on Election Integrity lawsuit.  In that case, the Commission attempted to gather extensive voter data without proper notice or transparency, and the complaint stated that the Commission “deprived EPIC’s members of their liberty interest in avoiding the disclosure of personal matters…without providing notice” [2].  This example shows how failing to clearly communicate data practices can violate people’s privacy and damage trust, even when the organization claims to be acting responsibly.
+
+Another concern is the possibility of players giving uninformed consent.  For example, a younger player might assume the pop-up is just a normal game message and click “I agree” without reading anything.  A parent might also misunderstand the pop-up and believe the game collects less data than it actually does.  These scenarios can lead to players feeling misled or exposed if they later discover the full extent of the data collection.  Even if the data collected is minimal, the ethical issue remains the same: players deserve to understand what they are agreeing to.
 
 
