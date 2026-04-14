@@ -1,1 +1,4 @@
-Welcome to the CS230_Group3 wiki!
+Members
+Diego Romo
+Gabriel Smith
+Ethan Fern
