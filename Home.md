@@ -1,6 +1,6 @@
 # Game Sector
 
-# Members
+# Group 3 Members
 * Diego Romo
 * Gabriel Smith
 * Ethan Fern
