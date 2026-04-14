@@ -1,3 +1,5 @@
+# Game Sector
+
 # Members
 * Diego Romo
 * Gabriel Smith
