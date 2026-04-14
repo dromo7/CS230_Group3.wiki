@@ -15,7 +15,7 @@ What design choices would help keep players safe from addictive or manipulative 
 # 1.C. Strategy with Ethical Impacts and Ethical Safeguards
 ## 1.C.1.1 Objective and Key Result
 As an example of the ethical commitments described above, in-game cosmetic purchases directly impact player’s experiences, one of the stakeholders of our company, along with the investors in Game Sector, another key stakeholder. The handling of player’s payment information must be done with utmost attention to security, and the items available for purchase must be as appealing as possible to players to fulfill our fiduciary duty to shareholders. These items must not offer a gameplay advantage, as that would punish players who decide not to purchase them, and their allocation mustn't be the result of a randomized reward, as that would function essentially as gambling.
-### 1.C.1.2 Metric(s) with Experiment(s)
+## 1.C.1.2 Metric(s) with Experiment(s)
 The metric we will use to evaluate the efficacy of our in-game purchases will be the sales of our in-game products as compared with those of games with similar player bases that do use mechanics like in-game currency and lootboxes. It is our expectation that sales of these items will be as high or better than these other games if they are designed with enough visual flair and appeal. 
 ## 1.C.1.3 Ethical Impact(s)/Issue(s)
 Any online service that involves payment processing runs the risk of being breached by online hackers. Sony suffered such an attack and gave sensitive information of thousands of customers to the hackers [1]. Game Sector will take this responsibility seriously and will employ strict security measures to keep our customer’s data private.
