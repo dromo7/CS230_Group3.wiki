@@ -10,7 +10,9 @@ Our idea came from our own experiences as gamers and from class discussions abou
 Our mission is to create an accessible and ethical gaming experience that also prioritizes the player’s well being, data privacy, and fair play.  Game Sector exists to design a game that is fun, engaging, and safe to the player.  Our purpose is to push the gaming industry toward healthier design practices by avoiding manipulative monetization, protecting user data/info, and ensuring inclusive, enjoyable gameplay for all players.  We value fairness, transparency, and respect for the player.
 ## 1.B.4 Key Questions
 How can we design a strategic game that stays fair without using pay-to-win mechanics?
+
 How do we protect the player data while still offering a good gameplay experience?
+
 What design choices would help keep players safe from addictive or manipulative features?
 # 1.C. Strategy with Ethical Impacts and Ethical Safeguards
 ## 1.C.1.1 OKR 1 Objective and Key Result
