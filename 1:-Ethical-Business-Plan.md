@@ -23,5 +23,6 @@ Any online service that involves payment processing runs the risk of being breac
 ### Ethical Safeguards
 We will hire experts in the field of cyber security along with researchers involved in the science of addiction to ensure our games are designed ethically. The researcher B.F. Skinner was a psychologist who believed that controlling an organism’s surrounding stimuli was the key to controlling its behavior [2]. He used experiments with mice in which they were split into 2 groups, one of whom received a consistent reward when pressing a button, the other which received a reward at random when pressing a button. The second group became obsessed with the button, and this forms the basis of many unethical game’s design. We hope to avoid this scenario by employing experts in the field of psychology.
 ## OKR 2
+### Objective and Key Result
 
 
