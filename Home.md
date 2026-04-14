@@ -1,4 +1,4 @@
-Members
-Diego Romo
-Gabriel Smith
-Ethan Fern
+# Members
+* Diego Romo
+* Gabriel Smith
+* Ethan Fern
