@@ -1,7 +1,7 @@
-# Company Name
+# 1.A. Company Name
 Game Sector
 
-# Long Term Vision Statement
+# 1.B. Long Term Vision Statement
 ## Goals
 Our main goal is to create a strategic game that is fun, fair, and accessible to all players.  We want to show that games can be engaging without using pay-to-win systems, manipulative design, or unnecessary data collection.  Over time, we hope to influence the gaming industry by proving that ethical game design can still lead to a successful and enjoyable product.
 ## Idea Origination
