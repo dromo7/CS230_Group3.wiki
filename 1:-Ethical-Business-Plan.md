@@ -84,4 +84,5 @@ One of the main concerns is privacy.  If the transparency pop-up is confusing or
 
 Another concern is the possibility of players giving uninformed consent.  For example, a younger player might assume the pop-up is just a normal game message and click “I agree” without reading anything.  A parent might also misunderstand the pop-up and believe the game collects less data than it actually does.  These scenarios can lead to players feeling misled or exposed if they later discover the full extent of the data collection.  Even if the data collected is minimal, the ethical issue remains the same: players deserve to understand what they are agreeing to.
 
+<img width="932" height="607" alt="image" src="https://github.com/user-attachments/assets/7273426b-2f0b-40e0-85af-8735193474b1" />
 
