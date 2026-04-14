@@ -12,3 +12,5 @@ Our mission is to create an accessible and ethical gaming experience that also p
 How can we design a strategic game that stays fair without using pay-to-win mechanics?
 How do we protect the player data while still offering a good gameplay experience?
 What design choices would help keep players safe from addictive or manipulative features?
+# Strategy with Ethical Impacts and Ethical Safeguards
+
