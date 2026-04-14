@@ -2,28 +2,28 @@
 Game Sector
 
 # 1.B. Long Term Vision Statement
-## Goals
+## 1.B.1 Goals
 Our main goal is to create a strategic game that is fun, fair, and accessible to all players.  We want to show that games can be engaging without using pay-to-win systems, manipulative design, or unnecessary data collection.  Over time, we hope to influence the gaming industry by proving that ethical game design can still lead to a successful and enjoyable product.
-## Idea Origination
+## 1.B.2 Idea Origination
 Our idea came from our own experiences as gamers and from class discussions about ethics in technology.  We noticed how many games rely on addictive mechanics or unfair monetization, and we wanted to create something that avoids those problems.  Additionally, we want to make ourselves transparent and let players know that they’re information when playing our game is safe and will not be misused for the company’s benefit.  This pushed us to build a strategic game that focuses on skill, fairness, and player well-being.
-## Purpose/Values/Mission
+## 1.B.3 Purpose/Values/Mission
 Our mission is to create an accessible and ethical gaming experience that also prioritizes the player’s well being, data privacy, and fair play.  Game Sector exists to design a game that is fun, engaging, and safe to the player.  Our purpose is to push the gaming industry toward healthier design practices by avoiding manipulative monetization, protecting user data/info, and ensuring inclusive, enjoyable gameplay for all players.  We value fairness, transparency, and respect for the player.
-## Key Questions
+## 1.B.4 Key Questions
 How can we design a strategic game that stays fair without using pay-to-win mechanics?
 How do we protect the player data while still offering a good gameplay experience?
 What design choices would help keep players safe from addictive or manipulative features?
-# Strategy with Ethical Impacts and Ethical Safeguards
+# 1.C. Strategy with Ethical Impacts and Ethical Safeguards
 ## OKR 1
-### Objective and Key Result
+### 1.C.1.1 Objective and Key Result
 As an example of the ethical commitments described above, in-game cosmetic purchases directly impact player’s experiences, one of the stakeholders of our company, along with the investors in Game Sector, another key stakeholder. The handling of player’s payment information must be done with utmost attention to security, and the items available for purchase must be as appealing as possible to players to fulfill our fiduciary duty to shareholders. These items must not offer a gameplay advantage, as that would punish players who decide not to purchase them, and their allocation mustn't be the result of a randomized reward, as that would function essentially as gambling.
-### Metric(s) with Experiment(s)
+### 1.C.1.2 Metric(s) with Experiment(s)
 The metric we will use to evaluate the efficacy of our in-game purchases will be the sales of our in-game products as compared with those of games with similar player bases that do use mechanics like in-game currency and lootboxes. It is our expectation that sales of these items will be as high or better than these other games if they are designed with enough visual flair and appeal. 
-### Ethical Impact(s)/Issue(s)
+### 1.C.1.3 Ethical Impact(s)/Issue(s)
 Any online service that involves payment processing runs the risk of being breached by online hackers. Sony suffered such an attack and gave sensitive information of thousands of customers to the hackers [1]. Game Sector will take this responsibility seriously and will employ strict security measures to keep our customer’s data private.
-### Ethical Safeguards
+### 1.C.1.4 Ethical Safeguards
 We will hire experts in the field of cyber security along with researchers involved in the science of addiction to ensure our games are designed ethically. The researcher B.F. Skinner was a psychologist who believed that controlling an organism’s surrounding stimuli was the key to controlling its behavior [2]. He used experiments with mice in which they were split into 2 groups, one of whom received a consistent reward when pressing a button, the other which received a reward at random when pressing a button. The second group became obsessed with the button, and this forms the basis of many unethical game’s design. We hope to avoid this scenario by employing experts in the field of psychology.
 ## OKR 2
-### Objective and Key Result
+### 1.C.2.1 Objective and Key Result
 An objective that my team’s company is trying to achieve is to develop strong data-privacy practices that minimize data collection and keep players informed about how their information is used.
 
 A key result that supports this objective is achieving 90% player comprehension on the data-transparency pop up during usability testing.  This key result focuses on making sure players clearly understand what information the game collects and why.  According to the research done by the Pew Research Center, “Many Americans have little to no understanding of what companies are doing with the data that is collected about them” and their survey found that “just 9% of adults say they always read a company’s privacy policy before agreeing to the terms and conditions…More than a third of adults (36%) say they never read a privacy policy before agreeing to it” [1], which reinforces why our transparency pop-up must be simple and easy for players to understand.
@@ -34,7 +34,7 @@ Our customer base is diverse, including teenagers, college students, and adults 
 
 Additional stakeholders include the company itself, which must design and test the transparency interface; cloud service providers that store user data; and platform companies such as the Apple App Store and Google Play, which enforce their own privacy and data-handling requirements.  Government and regulatory bodies like COPPA, GDPR, and CCPA also shape what information can be collected and how it must be disclosed.  These groups are connected through shared responsibilities: players depend on Game Sector to protect their information, parents depend on both the company and regulators to ensure safe use for minors, and the company depends on cloud providers and platform policies to remain compliant.  Achieving this key result strengthens trust across all stakeholders by demonstrating that players genuinely understand how their data is handled.
 
-### Metric(s) with Experiment(s)
+### 1.C.2. 2 Metric(s) with Experiment(s)
 Success for this OKR will be measured by how well players understand the data-transparency pop-up after seeing it.  The main metric we will use is the player comprehension rate, which tells us the percentage of users who correctly understand what data the game collects and why.  To measure this, we will run a usability study where players go through a short account-creation flow and then answer a simple five question quiz about the pop-up.  For example, we will recruit around 150 players from our target audience and ask questions about what data is collected, how it is stored, and whether players can opt out of certain types of data.  If at least 90% of participants answer four out of the five questions correctly (80%), then we will consider the Key Result achieved.  If the score is lower, we will revise the pop-up to make it clearer and run the test again.
 
 Here is the actual quiz we will use:
