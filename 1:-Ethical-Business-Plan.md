@@ -45,24 +45,28 @@ Q1.  What types of data does Game Sector collect?
      C. Your photos
      D. Your text messages
         Correct Answer: A
+
 Q2.  Why does the game collect gameplay statistics?
      A. To sell data to advertisers
      B. To improve fairness and match players by skill
      C. To track your location
      D. For unrelated marketing purposes
         Correct Answer: B
+
 Q3.  Where is your data stored?
      A. On unsecured public servers
      B. On Game Sector’s secure cloud servers
      C. On every player’s device
      D. On social media platforms
         Correct Answer: B
+
 Q4.  Can players opt out of certain data collection?
      A. Yes, for non essential data
      B. No, players have no control
      C. Only if they pay for premium
      D. Only if they delete their account
         Correct Answer: A
+
 Q5. When does Game Sector notify players about data changes?
      A. Never
      B. Only after complaints
@@ -70,9 +74,9 @@ Q5. When does Game Sector notify players about data changes?
      D. Only once per year
         Correct Answer: C
 
-	A second metric we will use is the task success rate, which focuses on whether players can simply explain the data-collection practices in their own words.  This helps us see if players truly understand the information rather than just selecting the right quiz answers.  To measure this, we will run a smaller think-aloud study with about 50 participants.  After viewing the pop-up, each person will be asked to describe what data the game collects and why it is needed.  Their responses will be reviewed and scored as either fully correct, partially correct, or incorrect.  Our goal is for at least 85% of the participants to give a fully correct explanation.  A fully correct response must simply explain both what data is collected and why.  If many players struggle, that will show us that the pop-up still needs improvement.
+A second metric we will use is the task success rate, which focuses on whether players can simply explain the data-collection practices in their own words.  This helps us see if players truly understand the information rather than just selecting the right quiz answers.  To measure this, we will run a smaller think-aloud study with about 50 participants.  After viewing the pop-up, each person will be asked to describe what data the game collects and why it is needed.  Their responses will be reviewed and scored as either fully correct, partially correct, or incorrect.  Our goal is for at least 85% of the participants to give a fully correct explanation.  A fully correct response must simply explain both what data is collected and why.  If many players struggle, that will show us that the pop-up still needs improvement.
 
-	Together, these two experiments help us measure both accuracy and real understanding.  The quiz gives us a clear percentage score and the think-aloud interviews show whether players can actually explain the information.  Using both methods helps us make sure our data-privacy practices are clear, transparent, and easy for players to understand.
+Together, these two experiments help us measure both accuracy and real understanding.  The quiz gives us a clear percentage score and the think-aloud interviews show whether players can actually explain the information.  Using both methods helps us make sure our data-privacy practices are clear, transparent, and easy for players to understand.
 ### Ethical Impact(s)/Issue(s)
 Pursuing this OKR brings several ethical implications and potential issues.  Since our goal is to minimize data collection and keep players informed about how their information is used, we have to consider what could happen if players misunderstand the transparency pop-up or if the information is not communicated clearly enough.  Even with good intentions, unclear data practices can lead to players unknowingly agreeing to something they did not fully understand, which raises serious ethical concerns around informed consent and privacy.
 
