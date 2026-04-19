@@ -3,7 +3,9 @@ Game Sector
 
 # 1.B. Long Term Vision Statement
 ## 1.B.1 Goals
-Our main goal is to create a strategic game that is fun, fair, and accessible to all players.  We want to show that games can be engaging without using pay-to-win systems, manipulative design, or unnecessary data collection.  Over time, we hope to influence the gaming industry by proving that ethical game design can still lead to a successful and enjoyable product.
+Our main goal is to create a strategic game that is fun, fair, and accessible to all players. We want to show that games can be engaging without pay‑to‑win systems, manipulative design, or unnecessary data collection. Our goal also includes protecting player privacy and building trust with the people who interact with our game, including players, parents, the platforms that host it, and our own development team.
+
+We aim to design a game that meets the needs of our customers—students, casual gamers, and competitive players who value skill‑based progression and fairness. They come from different backgrounds and income levels but share the same interest in games that reward strategy instead of spending. By focusing on transparency and ethical design, we want to create a product that entertains players, respects their data, and sets a higher standard for fairness in the industry.
 ## 1.B.2 Idea Origination
 Our idea came from our own experiences as gamers and from the lecture slides about ethics in technology.  We noticed how many games rely on addictive mechanics or unfair monetization, and we wanted to create something that avoids those problems.  Additionally, we want to make ourselves transparent and let players know that they’re information when playing our game is safe and will not be misused for the company’s benefit.  This pushed us to build a strategic game that focuses on skill, fairness, and player well-being.
 ## 1.B.3 Purpose/Values/Mission
