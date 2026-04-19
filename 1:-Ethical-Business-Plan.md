@@ -9,7 +9,11 @@ We aim to design a game that meets the needs of our customers—students, casual
 ## 1.B.2 Idea Origination
 Our idea came from our own experiences as gamers and from the lecture slides about ethics in technology.  We noticed how many games rely on addictive mechanics or unfair monetization, and we wanted to create something that avoids those problems.  We also want to be transparent and let players know that their information is safe and will not be misused for the company’s benefit.  These concerns pushed us to build a strategic game that focuses on skill, fairness, and player well-being.
 ## 1.B.3 Purpose/Values/Mission
-Our mission is to create an accessible and ethical gaming experience that also prioritizes the player’s well being, data privacy, and fair play.  Game Sector exists to design a game that is fun, engaging, and safe to the player.  Our purpose is to push the gaming industry toward healthier design practices by avoiding manipulative monetization, protecting user data/info, and ensuring inclusive, enjoyable gameplay for all players.  We value fairness, transparency, and respect for the player.
+Our mission is to create an accessible and ethical gaming experience that prioritizes the player’s well‑being, data privacy, and fair play. Game Sector exists to design a game that is fun, engaging, and safe for all players. Our purpose is to push the gaming industry toward healthier design practices by avoiding manipulative monetization, protecting user data, and ensuring inclusive, enjoyable gameplay for everyone.
+
+We aim to serve our players, parents, and gaming communities by building trust through transparency and fairness. Our customers—students, casual gamers, and competitive players—value skill‑based progression and safety, and we want our design choices to reflect those values. We also recognize the role of platforms and regulators that help keep our game secure and ethical.
+
+We value fairness, transparency, and respect for the player, and we believe these principles should guide every decision we make as developers and as a company.
 ## 1.B.4 Key Questions
 How can we design a strategic game that stays fair without using pay-to-win mechanics?
 
