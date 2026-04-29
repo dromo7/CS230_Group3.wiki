@@ -86,7 +86,7 @@ A second metric we will use is the task success rate, which focuses on whether p
 
 To capture longer-term understanding, we will also track whether players revisit the “Learn More” page or adjust their privacy settings later.  This helps us see if comprehension leads to meaningful behavior.  Using both immediate and long-term metrics helps us make sure our data-privacy practices are clear, transparent, and easy for players to understand.
 
-	Together, these two experiments help us measure both accuracy and real understanding.  The quiz gives us a clear percentage score and the think-aloud interviews show whether players can actually explain the information.  Using both methods helps us make sure our data-privacy practices are clear, transparent, and easy for players to understand.
+Together, these two experiments help us measure both accuracy and real understanding.  The quiz gives us a clear percentage score and the think-aloud interviews show whether players can actually explain the information.  Using both methods helps us make sure our data-privacy practices are clear, transparent, and easy for players to understand.
 
 ## 1.C.2.3 OKR 2 Ethical Impact(s)/Issue(s)
 Pursuing this OKR brings several ethical implications and potential issues.  Since our goal is to minimize data collection and keep players informed about how their information is used, we have to consider what could happen if players misunderstand the transparency pop-up or if the information is not communicated clearly enough.  Even with good intentions, unclear data practices can lead to players unknowingly agreeing to something they did not fully understand, which raises serious ethical concerns around informed consent and privacy.
