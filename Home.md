@@ -6,5 +6,4 @@
 * Ethan Fern
 
 # Links
-* [Lightning Round](Project 4 Lightning Round Presentation.pdf)
-* Project 4 PDF
+[text](Project 4 Lightning Round Presentation.pdf)
