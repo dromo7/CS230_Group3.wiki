@@ -3,7 +3,7 @@
 2. Harvard University. B. F. Skinner. Department of Psychology, Faculty of Arts and Sciences, 2026. https://psychology.fas.harvard.edu/people/b-f-skinner
 
 3. B. Auxier, L. Raine, M. Anderson, A. Perrin, M. Kumar, and E. Turner, “Americans’ attitudes and experiences with privacy policies and laws”, Pew Research Center, November, 2019
-[Americans’ attitudes and experiences with privacy policies and laws | Pew Research Center](https://www.pewresearch.org/internet/2019/11/15/americans-attitudes-and-experiences-with-privacy-policies-and-laws/?utm_source=copilot.com)
+[Americans’ attitudes and experiences with privacy policies and laws | Pew Research Center](https://www.pewresearch.org/internet/2019/11/15/americans-attitudes-and-experiences-with-privacy-policies-and-laws/)
 	
 4. Electronic Privacy Information Center.  Amended Complaint for Injunctive Relief: EPIC v. Presidential Advisory Commission on Election Integrity.  U.S. District Court for the District of Columbia, July 7, 2017.
 [Amended Complaint for Injunctive Relief: EPIC v. Presidential Advisory Commission on Election Integrity](https://epic.org/wp-content/uploads/privacy/litigation/voter/epic-v-commission/EPIC-v-Commission-TRO-amended-complaint.pdf)
