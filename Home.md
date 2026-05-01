@@ -6,5 +6,5 @@
 * Ethan Fern
 
 # Links
-Lighting Round Presentation
-Project 4 PDF
+* Lighting Round Presentation
+* Project 4 PDF
