@@ -27,5 +27,10 @@
 
 # Gabriel
 
+11. ACM. “ACM Code of Ethics”, 2018. https://www.acm.org/code-of-ethics
+
+12. Encyclopaedia Britannica. “John Carmack Biography”, 2026. https://www.britannica.com/science/game-theory/Two-person-variable-sum-games
+
+13. TED. “Mikko Hypponen, Cybersecurity Expert”, 2026. https://www.ted.com/speakers/mikko_hypponen#
 
 
