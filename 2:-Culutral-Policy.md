@@ -1,12 +1,12 @@
-# Core Values
+# 2.A Core Values
 Game Sector aims to be seen as a company that prioritizes fairness, trust, and respect for its players. We want to be recognized as a team of developers that prove games can be successful without relying on pay to win systems, manipulative mechanics, or excessive data collection. Our core values are built around ethical responsibility, meaning that every design decision is made with the player’s well being in mind rather than purely for financial gain. This includes ensuring that all players have an equal opportunity to succeed based on skill rather than spending money to gain power. 
 Transparency is another key value of our company. We believe that players deserve to understand how the game works, including how matchmaking systems function, how data is collected, and how monetization is structured. By being open about these systems, we aim to build long term trust with our users. We also value accessibility and inclusivity, making sure the game can be enjoyed by players from different backgrounds, skill levels, and financial situations. Overall, Game Sector strives to be known as a company that treats its players fairly and builds lasting relationships based on trust and integrity. 
 
-# Motivation
+# 2.B Motivation
 At Game Sector, our motivation comes from our shared passion for gaming as a positive and meaningful experience. We love creating environments where players can engage in strategic thinking, compete fairly, and enjoy gameplay without feeling pressured or manipulated. We believe that gems should serve as a source of entertainment, creativity, and connection, rather than a system that is designed to maximize profit at the expense of the player. This belief drives us to design systems that reward skill, encourage fair competition, and promote healthy engagement. 
 We are also very aware of the challenges and risks present in the modern gaming industry. We fear becoming similar to companies that prioritize profit over ethical responsibility, leading to unfair advantages, addictive systems, or misuse of player data. We also fear losing the trust of our players, as trust is essential for long term success. Another concern is that even with good intentions, poorly designed system could unintentionally create an imbalance or negative experience for certain groups of players. These concerns push us to continuously evaluate our design choices and stay committed to our mission of ethical game development. 
 
-# Summary
+# 2.C Summary
 1. Fair 
 2. Transparent
 3. Player-First Game Design
