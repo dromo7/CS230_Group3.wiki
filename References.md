@@ -10,3 +10,8 @@
 
 5. Federal Trade Commission. Mobile Privacy Disclosures: Building Trust Through Transparency. FTC Staff Report, February, 2013.
 [Mobile Privacy Disclosures: Building Trust Through Transparency](https://www.ftc.gov/sites/default/files/documents/reports/mobile-privacy-disclosures-building-trust-through-transparency-federal-trade-commission-staff-report/130201mobileprivacyreport.pdf)
+
+6.
+
+7.
+
